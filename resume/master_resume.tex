@@ -1,0 +1,125 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{geometry}
+\geometry{left=0.5in,right=0.5in,top=0.45in,bottom=0.45in}
+
+\pagestyle{empty}
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large\bfseries}{}{0em}{}[\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\Huge \scshape Sukhad Tamboli} \\ \vspace{2pt}
+  {\small Generative AI Developer $|$ LLM, RAG and Agentic AI Systems} \\ \vspace{2pt}
+  \small Nagpur / Pune, Maharashtra, India $|$ +91 8237828486 $|$ \href{mailto:sukhadtaamboli@gmail.com}{sukhadtaamboli@gmail.com} \\
+  \href{https://www.linkedin.com/in/sukhad-tamboli-605174218}{linkedin.com/in/sukhad-tamboli-605174218} $|$
+  \href{https://github.com/SukhadTamboli}{github.com/SukhadTamboli}
+\end{center}
+
+% Summary
+\section{Summary}
+\small{
+% TAILOR_SUMMARY_START
+Generative AI Developer with 1 year 9 months of experience building centralized AI Gateways on FastAPI, multi-agent LangGraph and LangChain systems, FastMCP servers, enterprise RAG pipelines (Milvus, Neo4j), and open-source LLM serving with vLLM and Ollama.
+% TAILOR_SUMMARY_END
+}
+
+% Education
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Bachelor of Technology in Data Science}{08/2020 -- 06/2024}
+    {G. H. Raisoni College of Engineering}{Nagpur, India}
+  \resumeSubheading
+    {Student Exchange Program}{08/2022 -- 12/2022}
+    {IIT Gandhinagar}{Gujarat, India}
+\resumeSubHeadingListEnd
+
+% Experience
+\section{Professional Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Gen AI Developer (Assistant Systems Engineer)}{05/2025 -- Present}
+    {Tata Consultancy Services}{Pune, India}
+    \resumeItemListStart
+% TAILOR_EXP_1_START
+      \resumeItem{Built a centralized, policy-driven AI Gateway on FastAPI with multi-LLM routing (OpenAI and Anthropic-compatible), RBAC, MongoDB conversation history, audit logging, and Grafana dashboards serving 10B+ tokens/month with input/output guardrails and token cost controls.}
+      \resumeItem{Developed a multi-agent IT support system using LangGraph and ServiceNow for intent detection, knowledge retrieval, troubleshooting, and escalation, plus n8n agents for ServiceNow Incident Analysis and Jira Automation.}
+      \resumeItem{Launched the enterprise Knowledge Hub (KHub) and agentic multi-node RAG pipelines with LangChain, LangGraph, sentence-transformer embeddings (1.5M+ vectors in Milvus), semantic search, re-ranking, and PII-masked ingestion serving 5B+ tokens/month.}
+      \resumeItem{Deployed open-source LLMs (Qwen-3, Gemma, Llama 3, Mistral 7B) on NVIDIA GPU infrastructure using vLLM and FastAPI; onboarded 500+ developers to Claude CLI, OpenAI Codex, and Continue.dev with central guardrails for jailbreak, toxicity, and bias filtering.}
+      \resumeItem{Built an MCP server (FastMCP) enforcing 100+ coding standards and integrating Jira with Claude and Codex, plus VS Code and IntelliJ orchestrators, a Neo4j graph-RAG pipeline, Grafana/Dynatrace monitoring, and Docker/OpenShift deployments.}
+      \resumeItem{Built an OCR pipeline with Table Transformer achieving 93\% accuracy, eliminating manual entry, and led 10+ GenAI POCs.}
+% TAILOR_EXP_1_END
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Machine Learning Intern}{12/2023 -- 06/2024}
+    {Whizoid Studio}{Indore, India}
+    \resumeItemListStart
+% TAILOR_EXP_2_START
+      \resumeItem{Built end-to-end ML pipelines for web scraping, data annotation, and YOLOv4 object detection.}
+% TAILOR_EXP_2_END
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% Technical Skills
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+% TAILOR_SKILLS_START
+    \textbf{Agentic AI \& LLMs:} LangGraph, LangChain, CrewAI, Model Context Protocol (MCP), Multi-Agent Systems, Tool Calling, RAG, Prompt Engineering, PEFT, AI Governance \\
+    \textbf{LLM Serving \& Inference:} vLLM, Ollama, Hugging Face Transformers, OpenAI API, Anthropic API, FastAPI \\
+    \textbf{Databases \& Search:} Milvus, FAISS, OpenSearch, MongoDB, PostgreSQL, Redis, Neo4j \\
+    \textbf{Programming, Cloud \& DevOps:} Python, PyTorch, React, Docker, OpenShift, Git, Grafana, AWS, Microsoft Azure
+% TAILOR_SKILLS_END
+  }}
+\end{itemize}
+
+% Projects
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Smart Waste Optimization using AI}{06/2024}
+    {Python, YOLOv8, Roboflow, AWS}{}
+    \resumeItemListStart
+      \resumeItem{Built a YOLOv8 classifier for recyclable, hazardous, wet, and general waste, reaching 92\% mAP on 8,000+ images.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Hand Gesture Recognition for Sign Language}{11/2023}
+    {Python, OpenCV, Mediapipe, LSTM}{}
+    \resumeItemListStart
+      \resumeItem{Built a custom 26-class Mediapipe dataset and LSTM model with 95\%+ accuracy and variable hand-size support.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% Publications
+\section{Publications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Automating the Machine Learning Process using PyCaret and Streamlit}{01/12/2022}
+    {IEEE INOCON}{}
+  \resumeSubheading
+    {Early Determination and Prognosis of Thyroid Disease}{01/12/2022}
+    {IEEE I2CT}{}
+\resumeSubHeadingListEnd
+
+\end{document}

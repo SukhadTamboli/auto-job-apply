@@ -1,0 +1,52 @@
+{
+  "personal": {
+    "firstName": "Alex",
+    "lastName": "Morgan",
+    "fullName": "Alex Morgan",
+    "email": "alex.morgan@example.com",
+    "phone": "+1-555-0100",
+    "phoneCountryCode": "+1",
+    "city": "Austin",
+    "state": "Texas",
+    "country": "United States",
+    "postalCode": "78701",
+    "linkedinUrl": "https://www.linkedin.com/in/alexmorgan",
+    "githubUrl": "https://github.com/alexmorgan",
+    "portfolioUrl": "https://alexmorgan.dev"
+  },
+  "workAuthorization": {
+    "authorizedInTargetCountry": true,
+    "requiresSponsorship": false,
+    "visaStatus": "Citizen / Permanent Resident",
+    "noticePeriodDays": 14,
+    "willingToRelocate": true
+  },
+  "compensation": {
+    "expectedSalary": "120000",
+    "currency": "USD"
+  },
+  "experience": {
+    "totalYears": 3,
+    "skillYears": {
+      "TypeScript": 3,
+      "JavaScript": 3,
+      "Node.js": 3,
+      "React": 2,
+      "Python": 2,
+      "SQL": 3
+    },
+    "highestDegree": "Bachelor's Degree",
+    "fieldOfStudy": "Computer Science",
+    "university": "State University",
+    "graduationYear": "2022"
+  },
+  "resumeSummary": "Full-stack software engineer with 3 years of experience building TypeScript/Node.js APIs, React web apps, and automated data pipelines.",
+  "fallbackResumePdfPath": "",
+  "commonAnswers": {
+    "whyDoYouWantToWorkHere": "I enjoy building reliable backend and full-stack systems and your engineering problems closely match my experience with TypeScript, Node.js, and scalable APIs.",
+    "gender": "Decline to self-identify",
+    "ethnicity": "Decline to self-identify",
+    "veteranStatus": "I am not a protected veteran",
+    "disabilityStatus": "I do not wish to answer"
+  }
+}

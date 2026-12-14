@@ -1,0 +1,127 @@
+\documentclass[letterpaper,10pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{geometry}
+\geometry{left=0.5in,right=0.5in,top=0.45in,bottom=0.45in}
+
+\pagestyle{empty}
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large\bfseries}{}{0em}{}[\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\Huge \scshape Sukhad Tamboli} \\ \vspace{2pt}
+  {\small Generative AI Developer $|$ LLM, RAG and Agentic AI Systems} \\ \vspace{2pt}
+  \small Nagpur / Pune, Maharashtra, India $|$ +91 8237828486 $|$ \href{mailto:sukhadtaamboli@gmail.com}{sukhadtaamboli@gmail.com} \\
+  \href{https://www.linkedin.com/in/sukhad-tamboli-605174218}{linkedin.com/in/sukhad-tamboli-605174218} $|$
+  \href{https://github.com/SukhadTamboli}{github.com/SukhadTamboli}
+\end{center}
+
+% Summary
+\section{Summary}
+\small{
+% TAILOR_SUMMARY_START
+AI Engineer with expertise in Python, PyTorch, and FastAPI, specializing in AI Trustworthiness evaluation and compliance for Gemini-based agents. Experienced in bias and explainability testing, red-teaming, and CI/CD integration.
+% TAILOR_SUMMARY_END
+}
+
+% Education
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Bachelor of Technology in Data Science}{08/2020 -- 06/2024}
+    {G. H. Raisoni College of Engineering}{Nagpur, India}
+  \resumeSubheading
+    {Student Exchange Program}{08/2022 -- 12/2022}
+    {IIT Gandhinagar}{Gujarat, India}
+\resumeSubHeadingListEnd
+
+% Experience
+\section{Professional Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Gen AI Developer (Assistant Systems Engineer)}{05/2025 -- Present}
+    {Tata Consultancy Services}{Pune, India}
+    \resumeItemListStart
+% TAILOR_EXP_1_START
+      \resumeItem{Built evaluation datasets and scenarios for AssureAI's 19 Trustworthiness checks, including bias, toxicity, and explainability tests.}
+      \resumeItem{Maintained CI/CD threshold-gate configuration to ensure evaluation suites run on every commit.}
+      \resumeItem{Triaged and routed failures to the appropriate owner, ensuring timely resolution of issues.}
+      \resumeItem{Produced audit evidence packages for CSG review-board submissions, including provenance, evidence exportability, and regulation-coverage reports.}
+      \resumeItem{Maintained dataset coverage gaps and tracked new domains, data types, and regulatory contexts for agent expansion.}
+      \resumeItem{Led 10+ GenAI proof-of-concept (POC) projects, including OCR pipeline with Table Transformer achieving 93\% accuracy.}
+% TAILOR_EXP_1_END
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Machine Learning Intern}{12/2023 -- 06/2024}
+    {Whizoid Studio}{Indore, India}
+    \resumeItemListStart
+% TAILOR_EXP_2_START
+      \resumeItem{Developed end-to-end ML pipelines for web scraping, data annotation, and YOLOv4 object detection.}
+% TAILOR_EXP_2_END
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% Technical Skills
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+% TAILOR_SKILLS_START
+    \textbf{Programming:} Python, PyTorch, FastAPI \\
+    \textbf{AI \& ML:} AssureAI, LangGraph, LangChain, RAG, vLLM, Ollama \\
+    \textbf{Databases \& Search:} Milvus, Neo4j, FAISS \\
+    \textbf{Cloud \& DevOps:} Docker, OpenShift, Git, AWS, Microsoft Azure \\
+    \textbf{Testing \& Evaluation:} Bias Testing, Explainability (SHAP/LIME), Red-Teaming \\
+    \textbf{CI/CD:} CI/CD threshold gates, GitHub Actions
+% TAILOR_SKILLS_END
+  }}
+\end{itemize}
+
+% Projects
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Smart Waste Optimization using AI}{06/2024}
+    {Python, YOLOv8, Roboflow, AWS}{}
+    \resumeItemListStart
+      \resumeItem{Built a YOLOv8 classifier for recyclable, hazardous, wet, and general waste, reaching 92\% mAP on 8,000+ images.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Hand Gesture Recognition for Sign Language}{11/2023}
+    {Python, OpenCV, Mediapipe, LSTM}{}
+    \resumeItemListStart
+      \resumeItem{Built a custom 26-class Mediapipe dataset and LSTM model with 95\%+ accuracy and variable hand-size support.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% Publications
+\section{Publications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Automating the Machine Learning Process using PyCaret and Streamlit}{01/12/2022}
+    {IEEE INOCON}{}
+  \resumeSubheading
+    {Early Determination and Prognosis of Thyroid Disease}{01/12/2022}
+    {IEEE I2CT}{}
+\resumeSubHeadingListEnd
+
+\end{document}

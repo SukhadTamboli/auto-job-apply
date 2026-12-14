@@ -1,0 +1,25 @@
+{
+  "name": "linkedin-auto-apply-agent",
+  "version": "1.0.0",
+  "description": "Free-to-run LinkedIn & external ATS job application agent with local/free-tier LLM routing and LaTeX resume tailoring.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "login": "tsx src/index.ts login",
+    "run": "tsx src/index.ts run",
+    "test:llm": "tsx src/index.ts test-llm",
+    "test:latex": "tsx src/index.ts test-latex",
+    "tailor": "tsx src/index.ts tailor"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

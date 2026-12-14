@@ -1,0 +1,18 @@
+{
+  "country": "United States",
+  "locations": ["United States", "Remote"],
+  "keywords": ["Software Engineer", "Full Stack Developer", "Backend Engineer"],
+  "skills": ["TypeScript", "Node.js", "React", "Python", "PostgreSQL", "Docker"],
+  "experienceLevels": ["entry", "associate", "mid_senior"],
+  "workplaceTypes": ["remote", "hybrid", "onsite"],
+  "datePosted": "past_week",
+  "easyApplyOnly": false,
+  "includeExternalSites": true,
+  "jobSources": ["linkedin", "naukri", "indeed", "wellfound"],
+  "customCareerUrls": [],
+  "minMatchScore": 65,
+  "maxApplicationsPerRun": 10,
+  "excludeCompanies": [],
+  "excludeTitleKeywords": ["Senior Staff", "Principal", "Director", "VP"],
+  "alwaysApplyTitleKeywords": []
+}

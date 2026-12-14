@@ -1,0 +1,90 @@
+\documentclass[letterpaper,10.5pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{geometry}
+\geometry{left=0.55in,right=0.55in,top=0.5in,bottom=0.5in}
+
+\pagestyle{empty}
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large\bfseries}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\Huge \scshape Alex Morgan} \\ \vspace{2pt}
+  \small Austin, TX $|$ +1-555-0100 $|$ \href{mailto:alex.morgan@example.com}{alex.morgan@example.com} $|$
+  \href{https://www.linkedin.com/in/alexmorgan}{linkedin.com/in/alexmorgan} $|$
+  \href{https://github.com/alexmorgan}{github.com/alexmorgan}
+\end{center}
+
+% Summary
+\section{Summary}
+\small{
+% TAILOR_SUMMARY_START
+Full-stack software engineer with 3+ years of experience designing resilient TypeScript/Node.js backend services, React frontends, and PostgreSQL data pipelines.
+% TAILOR_SUMMARY_END
+}
+
+% Skills
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.0in, label={}]
+  \small{\item{
+% TAILOR_SKILLS_START
+    \textbf{Languages:} TypeScript, JavaScript, Python, SQL \\
+    \textbf{Frameworks:} Node.js, React, Next.js, Express, Playwright \\
+    \textbf{Data \& Cloud:} PostgreSQL, Redis, Docker, AWS, GitHub Actions
+% TAILOR_SKILLS_END
+  }}
+\end{itemize}
+
+% Experience
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Software Engineer}{2023 -- Present}
+    {Acme Tech}{Austin, TX}
+    \resumeItemListStart
+% TAILOR_EXP_1_START
+      \resumeItem{Built and scaled Node.js/TypeScript REST and GraphQL microservices handling 1.2M+ daily requests with 99.95\% uptime.}
+      \resumeItem{Optimized PostgreSQL queries and Redis caching layers, cutting p95 API latency by 42\%.}
+      \resumeItem{Developed interactive React dashboards and CI/CD pipelines using Docker and GitHub Actions.}
+% TAILOR_EXP_1_END
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Junior Software Developer}{2022 -- 2023}
+    {Beta Labs}{Remote}
+    \resumeItemListStart
+% TAILOR_EXP_2_START
+      \resumeItem{Implemented customer onboarding workflows in React and Express, reducing drop-off by 18\%.}
+      \resumeItem{Automated end-to-end regression tests with Playwright and TypeScript across 40+ user flows.}
+% TAILOR_EXP_2_END
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% Education
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {State University}{2018 -- 2022}
+    {B.S. in Computer Science}{Austin, TX}
+\resumeSubHeadingListEnd
+
+\end{document}
